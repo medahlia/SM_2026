@@ -86,6 +86,8 @@ class Process(Element):
         self.max_queue = max_queue 
         self.failure = 0 # к-сть
         self.mean_queue = 0.0 # інтеграл довжини черги за часом
+
+        #!!!!!! 2task
         self.mean_load = 0.0 # інтеграл зайнятості пристрою за часом
 
     def in_act(self):

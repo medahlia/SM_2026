@@ -45,7 +45,7 @@ if __name__ == "__main__":
     model, create, cash1, cash2, out, switches = build_bank()
     model.simulate(T)
 
-    print(f"--Банк для автомобілістів, час моделювання {T:.0f}--\n")
+    print(f"--Банк для автомобілістів, {T:.0f}--\n")
     load1 = cash1.mean_load / model.tcurr
     load2 = cash2.mean_load / model.tcurr
     in_bank = (cash1.mean_queue + cash1.mean_load + cash2.mean_queue + cash2.mean_load) / model.tcurr

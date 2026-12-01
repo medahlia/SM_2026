@@ -340,7 +340,7 @@ def build_priority_demo():
 
 if __name__ == "__main__":
     random.seed(1)
-    print("=== Тест 1: мережа з лекції 5 (вибір маршруту за ймовірністю), час 100000 ===")
+    print("--Тест 1: вибір маршруту за ймовірністю, 100000--")
     model = build_test_network()
     model.simulate(100000.0)
     model.print_result()
@@ -356,7 +356,7 @@ if __name__ == "__main__":
               f"{r['середнє завантаження (зайнятих пристроїв)']:20.4f}{analytic_load[k]:20.3f}")
 
     random.seed(1)
-    print("\n\n=== Тест 2: вибір маршруту за пріоритетом з блокуванням, час 10000 ===")
+    print("\n\n--Тест 2: вибір маршруту за пріоритетом з блокуванням, 10000--")
     model = build_priority_demo()
     model.simulate(10000.0)
     model.print_result()

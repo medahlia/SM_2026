@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+  <net id="n-3." type="http://www.pnml.org/version-2009/grammar/ptnet">
+    <name>
+      <text>Задача 3. Мікроавтобуси</text>
+    </name>
+    <page id="object0">
+      <name>
+        <text>Free elements</text>
+      </name>
+      <toolspecific tool="PetriObjModel" version="2.8.1">
+        <petriObject contentVisible="true" index="0" modelId="free" name="Free elements" priority="0" x="0" y="0"/>
+      </toolspecific>
+      <place id="gen1">
+        <name>
+          <text>Генератор пасажирів 1</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="-308" y="625"/>
+        </graphics>
+      </place>
+      <place id="new1">
+        <name>
+          <text>Пасажир на зупинці 1</text>
+        </name>
+        <graphics>
+          <position x="-37" y="616"/>
+        </graphics>
+      </place>
+      <place id="Q1">
+        <name>
+          <text>Черга на зупинці 1</text>
+        </name>
+        <graphics>
+          <position x="400" y="600"/>
+        </graphics>
+      </place>
+      <place id="lost1">
+        <name>
+          <text>Втрачена виручка 1, грн</text>
+        </name>
+        <graphics>
+          <position x="139" y="304"/>
+        </graphics>
+      </place>
+      <place id="gen2">
+        <name>
+          <text>Генератор пасажирів 2</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="2614" y="614"/>
+        </graphics>
+      </place>
+      <place id="new2">
+        <name>
+          <text>Пасажир на зупинці 2</text>
+        </name>
+        <graphics>
+          <position x="2353" y="593"/>
+        </graphics>
+      </place>
+      <place id="Q2">
+        <name>
+          <text>Черга на зупинці 2</text>
+        </name>
+        <graphics>
+          <position x="1900" y="600"/>
+        </graphics>
+      </place>
+      <place id="lost2">
+        <name>
+          <text>Втрачена виручка 2, грн</text>
+        </name>
+        <graphics>
+          <position x="2157" y="369"/>
+        </graphics>
+      </place>
+      <place id="revA">
+        <name>
+          <text>Виручка A, грн</text>
+        </name>
+        <graphics>
+          <position x="1119" y="75"/>
+        </graphics>
+      </place>
+      <place id="revB">
+        <name>
+          <text>Виручка B, грн</text>
+        </name>
+        <graphics>
+          <position x="1129" y="567"/>
+        </graphics>
+      </place>
+      <place id="sA1">
+        <name>
+          <text>A: вільні місця на зупинці 1</text>
+        </name>
+        <initialMarking>
+          <text>25</text>
+        </initialMarking>
+        <graphics>
+          <position x="862" y="293"/>
+        </graphics>
+      </place>
+      <place id="sA2">
+        <name>
+          <text>A: вільні місця на зупинці 2</text>
+        </name>
+        <graphics>
+          <position x="1641" y="397"/>
+        </graphics>
+      </place>
+      <place id="occA1">
+        <name>
+          <text>A заповнюється на зуп. 1</text>
+        </name>
+        <graphics>
+          <position x="850" y="420"/>
+        </graphics>
+      </place>
+      <place id="arrA2">
+        <name>
+          <text>A прибув на зуп. 2</text>
+        </name>
+        <graphics>
+          <position x="1250" y="420"/>
+        </graphics>
+      </place>
+      <place id="occA2">
+        <name>
+          <text>A заповнюється на зуп. 2</text>
+        </name>
+        <graphics>
+          <position x="1581" y="269"/>
+        </graphics>
+      </place>
+      <place id="arrA1">
+        <name>
+          <text>A прибув на зуп. 1</text>
+        </name>
+        <graphics>
+          <position x="1234" y="283"/>
+        </graphics>
+      </place>
+      <place id="sB1">
+        <name>
+          <text>B: вільні місця на зупинці 1</text>
+        </name>
+        <graphics>
+          <position x="777" y="881"/>
+        </graphics>
+      </place>
+      <place id="sB2">
+        <name>
+          <text>B: вільні місця на зупинці 2</text>
+        </name>
+        <initialMarking>
+          <text>25</text>
+        </initialMarking>
+        <graphics>
+          <position x="1614" y="738"/>
+        </graphics>
+      </place>
+      <place id="occB1">
+        <name>
+          <text>B заповнюється на зуп. 1</text>
+        </name>
+        <graphics>
+          <position x="777" y="750"/>
+        </graphics>
+      </place>
+      <place id="arrB2">
+        <name>
+          <text>B прибув на зуп. 2</text>
+        </name>
+        <graphics>
+          <position x="1230" y="761"/>
+        </graphics>
+      </place>
+      <place id="occB2">
+        <name>
+          <text>B заповнюється на зуп. 2</text>
+        </name>
+        <graphics>
+          <position x="1616" y="856"/>
+        </graphics>
+      </place>
+      <place id="arrB1">
+        <name>
+          <text>B прибув на зуп. 1</text>
+        </name>
+        <graphics>
+          <position x="1251" y="930"/>
+        </graphics>
+      </place>
+      <transition id="Tg1">
+        <name>
+          <text>Прихід пасажира на зупинку 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>0.5</timeDelay>
+          <delayMeanValue>0.5</delayMeanValue>
+          <standardDeviation>0.2</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="-204" y="598"/>
+        </graphics>
+      </transition>
+      <transition id="join1">
+        <name>
+          <text>Стати в чергу 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="151" y="600"/>
+        </graphics>
+      </transition>
+      <transition id="ref1">
+        <name>
+          <text>Обрати інший маршрут 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>2</priority>
+        </toolspecific>
+        <graphics>
+          <position x="148" y="471"/>
+        </graphics>
+      </transition>
+      <transition id="Tg2">
+        <name>
+          <text>Прихід пасажира на зупинку 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>0.5</timeDelay>
+          <delayMeanValue>0.5</delayMeanValue>
+          <standardDeviation>0.2</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="2522" y="695"/>
+        </graphics>
+      </transition>
+      <transition id="join2">
+        <name>
+          <text>Стати в чергу 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="2166" y="653"/>
+        </graphics>
+      </transition>
+      <transition id="ref2">
+        <name>
+          <text>Обрати інший маршрут 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>2</priority>
+        </toolspecific>
+        <graphics>
+          <position x="2150" y="496"/>
+        </graphics>
+      </transition>
+      <transition id="boardA1">
+        <name>
+          <text>Сісти в A (зуп. 1)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>2</priority>
+        </toolspecific>
+        <graphics>
+          <position x="592" y="353"/>
+        </graphics>
+      </transition>
+      <transition id="depA12">
+        <name>
+          <text>A: проїзд 1→2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>20.0</timeDelay>
+          <delayMeanValue>20.0</delayMeanValue>
+          <standardDeviation>5.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1050" y="420"/>
+        </graphics>
+      </transition>
+      <transition id="relA2">
+        <name>
+          <text>A: висадка на зуп. 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>5.0</timeDelay>
+          <delayMeanValue>5.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1450" y="420"/>
+        </graphics>
+      </transition>
+      <transition id="boardA2">
+        <name>
+          <text>Сісти в A (зуп. 2)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>2</priority>
+        </toolspecific>
+        <graphics>
+          <position x="1801" y="283"/>
+        </graphics>
+      </transition>
+      <transition id="depA21">
+        <name>
+          <text>A: проїзд 2→1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>20.0</timeDelay>
+          <delayMeanValue>20.0</delayMeanValue>
+          <standardDeviation>5.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1433" y="290"/>
+        </graphics>
+      </transition>
+      <transition id="relA1">
+        <name>
+          <text>A: висадка на зуп. 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>5.0</timeDelay>
+          <delayMeanValue>5.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1043" y="281"/>
+        </graphics>
+      </transition>
+      <transition id="boardB1">
+        <name>
+          <text>Сісти в B (зуп. 1)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="590" y="750"/>
+        </graphics>
+      </transition>
+      <transition id="depB12">
+        <name>
+          <text>B: проїзд 1→2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>30.0</timeDelay>
+          <delayMeanValue>30.0</delayMeanValue>
+          <standardDeviation>5.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1027" y="764"/>
+        </graphics>
+      </transition>
+      <transition id="relB2">
+        <name>
+          <text>B: висадка на зуп. 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>5.0</timeDelay>
+          <delayMeanValue>5.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1427" y="759"/>
+        </graphics>
+      </transition>
+      <transition id="boardB2">
+        <name>
+          <text>Сісти в B (зуп. 2)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="1787" y="727"/>
+        </graphics>
+      </transition>
+      <transition id="depB21">
+        <name>
+          <text>B: проїзд 2→1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>30.0</timeDelay>
+          <delayMeanValue>30.0</delayMeanValue>
+          <standardDeviation>5.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1431" y="905"/>
+        </graphics>
+      </transition>
+      <transition id="relB1">
+        <name>
+          <text>B: висадка на зуп. 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>5.0</timeDelay>
+          <delayMeanValue>5.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1029" y="946"/>
+        </graphics>
+      </transition>
+      <arc id="a0" source="gen1" target="Tg1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a3" source="new1" target="join1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a5" source="new1" target="ref1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a6" source="Q1" target="ref1">
+        <inscription>
+          <text>30</text>
+        </inscription>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <informational>true</informational>
+        </toolspecific>
+      </arc>
+      <arc id="a8" source="gen2" target="Tg2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a11" source="new2" target="join2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a13" source="new2" target="ref2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a14" source="Q2" target="ref2">
+        <inscription>
+          <text>30</text>
+        </inscription>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <informational>true</informational>
+        </toolspecific>
+      </arc>
+      <arc id="a16" source="Q1" target="boardA1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a17" source="sA1" target="boardA1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a20" source="occA1" target="depA12">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a22" source="arrA2" target="relA2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a24" source="Q2" target="boardA2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a25" source="sA2" target="boardA2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a28" source="occA2" target="depA21">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a30" source="arrA1" target="relA1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a32" source="Q1" target="boardB1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a33" source="sB1" target="boardB1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a36" source="occB1" target="depB12">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a38" source="arrB2" target="relB2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a40" source="Q2" target="boardB2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a41" source="sB2" target="boardB2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a44" source="occB2" target="depB21">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a46" source="arrB1" target="relB1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a1" source="Tg1" target="gen1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a2" source="Tg1" target="new1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a4" source="join1" target="Q1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a7" source="ref1" target="lost1">
+        <inscription>
+          <text>20</text>
+        </inscription>
+      </arc>
+      <arc id="a9" source="Tg2" target="gen2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a10" source="Tg2" target="new2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a12" source="join2" target="Q2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a15" source="ref2" target="lost2">
+        <inscription>
+          <text>20</text>
+        </inscription>
+      </arc>
+      <arc id="a18" source="boardA1" target="occA1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a19" source="boardA1" target="revA">
+        <inscription>
+          <text>20</text>
+        </inscription>
+      </arc>
+      <arc id="a21" source="depA12" target="arrA2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a23" source="relA2" target="sA2">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a26" source="boardA2" target="occA2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a27" source="boardA2" target="revA">
+        <inscription>
+          <text>20</text>
+        </inscription>
+      </arc>
+      <arc id="a29" source="depA21" target="arrA1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a31" source="relA1" target="sA1">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a34" source="boardB1" target="occB1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a35" source="boardB1" target="revB">
+        <inscription>
+          <text>20</text>
+        </inscription>
+      </arc>
+      <arc id="a37" source="depB12" target="arrB2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a39" source="relB2" target="sB2">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+      <arc id="a42" source="boardB2" target="occB2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a43" source="boardB2" target="revB">
+        <inscription>
+          <text>20</text>
+        </inscription>
+      </arc>
+      <arc id="a45" source="depB21" target="arrB1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a47" source="relB1" target="sB1">
+        <inscription>
+          <text>25</text>
+        </inscription>
+      </arc>
+    </page>
+    <toolspecific tool="PetriObjModel" version="2.8.1">
+      <petriObjectLinks/>
+    </toolspecific>
+  </net>
+</pnml>

@@ -1,0 +1,1201 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+  <net id="n-2." type="http://www.pnml.org/version-2009/grammar/ptnet">
+    <name>
+      <text>Задача 2. ГВС</text>
+    </name>
+    <page id="object0">
+      <name>
+        <text>Free elements</text>
+      </name>
+      <toolspecific tool="PetriObjModel" version="2.8.1">
+        <petriObject contentVisible="true" index="0" modelId="free" name="Free elements" priority="0" x="0" y="0"/>
+      </toolspecific>
+      <place id="g1">
+        <name>
+          <text>Генератор</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="0" y="200"/>
+        </graphics>
+      </place>
+      <place id="arr1">
+        <name>
+          <text>Пункт прибуття</text>
+        </name>
+        <graphics>
+          <position x="272" y="200"/>
+        </graphics>
+      </place>
+      <place id="r1">
+        <name>
+          <text>Робот 1</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="424" y="62"/>
+        </graphics>
+      </place>
+      <place id="c1">
+        <name>
+          <text>Робот 1 з деталлю</text>
+        </name>
+        <graphics>
+          <position x="578" y="200"/>
+        </graphics>
+      </place>
+      <place id="ret1">
+        <name>
+          <text>Робот 1 повертається</text>
+        </name>
+        <graphics>
+          <position x="744" y="62"/>
+        </graphics>
+      </place>
+      <place id="q1">
+        <name>
+          <text>Черга верстата 1</text>
+        </name>
+        <graphics>
+          <position x="884" y="200"/>
+        </graphics>
+      </place>
+      <place id="v1slot1">
+        <name>
+          <text>Верстат 1 (вільні місця)</text>
+        </name>
+        <initialMarking>
+          <text>3</text>
+        </initialMarking>
+        <graphics>
+          <position x="1036" y="19"/>
+        </graphics>
+      </place>
+      <place id="d1">
+        <name>
+          <text>Оброблено на верстаті 1</text>
+        </name>
+        <graphics>
+          <position x="1205" y="199"/>
+        </graphics>
+      </place>
+      <place id="r2">
+        <name>
+          <text>Робот 2</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="1334" y="59"/>
+        </graphics>
+      </place>
+      <place id="c2">
+        <name>
+          <text>Робот 2 з деталлю</text>
+        </name>
+        <graphics>
+          <position x="1503" y="228"/>
+        </graphics>
+      </place>
+      <place id="ret2">
+        <name>
+          <text>Робот 2 повертається</text>
+        </name>
+        <graphics>
+          <position x="1637" y="56"/>
+        </graphics>
+      </place>
+      <place id="q2">
+        <name>
+          <text>Черга верстата 2</text>
+        </name>
+        <graphics>
+          <position x="1800" y="211"/>
+        </graphics>
+      </place>
+      <place id="v1slot2">
+        <name>
+          <text>Верстат 2</text>
+        </name>
+        <initialMarking>
+          <text>3</text>
+        </initialMarking>
+        <graphics>
+          <position x="1955" y="40"/>
+        </graphics>
+      </place>
+      <place id="d2">
+        <name>
+          <text>Оброблено на верстаті 2</text>
+        </name>
+        <graphics>
+          <position x="2124" y="205"/>
+        </graphics>
+      </place>
+      <place id="r3">
+        <name>
+          <text>Робот 3</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="2255" y="62"/>
+        </graphics>
+      </place>
+      <place id="c3">
+        <name>
+          <text>Робот 3 з деталлю</text>
+        </name>
+        <graphics>
+          <position x="2424" y="228"/>
+        </graphics>
+      </place>
+      <place id="ret3">
+        <name>
+          <text>Робот 3 повертається</text>
+        </name>
+        <graphics>
+          <position x="2585" y="56"/>
+        </graphics>
+      </place>
+      <place id="store1">
+        <name>
+          <text>Склад</text>
+        </name>
+        <graphics>
+          <position x="2716" y="205"/>
+        </graphics>
+      </place>
+      <place id="g2">
+        <name>
+          <text>Генератор</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="0" y="983"/>
+        </graphics>
+      </place>
+      <place id="arr2">
+        <name>
+          <text>Пункт прибуття</text>
+        </name>
+        <graphics>
+          <position x="255" y="972"/>
+        </graphics>
+      </place>
+      <place id="RA">
+        <name>
+          <text>Вільні роботи в A</text>
+        </name>
+        <initialMarking>
+          <text>3</text>
+        </initialMarking>
+        <graphics>
+          <position x="1740" y="626"/>
+        </graphics>
+      </place>
+      <place id="RB">
+        <name>
+          <text>Вільні роботи в B</text>
+        </name>
+        <graphics>
+          <position x="1251" y="1539"/>
+        </graphics>
+      </place>
+      <place id="RC">
+        <name>
+          <text>Вільні роботи в C</text>
+        </name>
+        <graphics>
+          <position x="2350" y="1556"/>
+        </graphics>
+      </place>
+      <place id="readyA">
+        <name>
+          <text>Робот біля деталі (A)</text>
+        </name>
+        <graphics>
+          <position x="578" y="983"/>
+        </graphics>
+      </place>
+      <place id="carryA">
+        <name>
+          <text>Робот з деталлю A-B</text>
+        </name>
+        <graphics>
+          <position x="884" y="983"/>
+        </graphics>
+      </place>
+      <place id="q1b">
+        <name>
+          <text>Черга верстата 1</text>
+        </name>
+        <graphics>
+          <position x="1228" y="1029"/>
+        </graphics>
+      </place>
+      <place id="v2slot1">
+        <name>
+          <text>Верстат 1 (вільні місця)</text>
+        </name>
+        <initialMarking>
+          <text>3</text>
+        </initialMarking>
+        <graphics>
+          <position x="1320" y="800"/>
+        </graphics>
+      </place>
+      <place id="d1b">
+        <name>
+          <text>Оброблено на верстаті 1</text>
+        </name>
+        <graphics>
+          <position x="1520" y="958"/>
+        </graphics>
+      </place>
+      <place id="readyB">
+        <name>
+          <text>Робот біля деталі (B)</text>
+        </name>
+        <graphics>
+          <position x="1802" y="983"/>
+        </graphics>
+      </place>
+      <place id="carryB">
+        <name>
+          <text>Робот з деталлю B-C</text>
+        </name>
+        <graphics>
+          <position x="2124" y="1018"/>
+        </graphics>
+      </place>
+      <place id="q2b">
+        <name>
+          <text>Черга верстата 2</text>
+        </name>
+        <graphics>
+          <position x="2419" y="1009"/>
+        </graphics>
+      </place>
+      <place id="v2slot2">
+        <name>
+          <text>Верстат 2 (вільні місця)</text>
+        </name>
+        <initialMarking>
+          <text>3</text>
+        </initialMarking>
+        <graphics>
+          <position x="2536" y="834"/>
+        </graphics>
+      </place>
+      <place id="d2b">
+        <name>
+          <text>Оброблено на верстаті 2</text>
+        </name>
+        <graphics>
+          <position x="2725" y="966"/>
+        </graphics>
+      </place>
+      <place id="readyC">
+        <name>
+          <text>Робот біля деталі (C)</text>
+        </name>
+        <graphics>
+          <position x="3025" y="983"/>
+        </graphics>
+      </place>
+      <place id="carryC">
+        <name>
+          <text>Робот з деталлю C-D</text>
+        </name>
+        <graphics>
+          <position x="3332" y="983"/>
+        </graphics>
+      </place>
+      <place id="store2">
+        <name>
+          <text>Склад</text>
+        </name>
+        <graphics>
+          <position x="3638" y="983"/>
+        </graphics>
+      </place>
+      <place id="retD">
+        <name>
+          <text>Робот повертається D-C</text>
+        </name>
+        <graphics>
+          <position x="3485" y="1243"/>
+        </graphics>
+      </place>
+      <transition id="Tg1">
+        <name>
+          <text>Надходження деталі</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>40.0</timeDelay>
+          <delayMeanValue>40.0</delayMeanValue>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="140" y="208"/>
+        </graphics>
+      </transition>
+      <transition id="cap1">
+        <name>
+          <text>Захоплення деталі 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>8.0</timeDelay>
+          <delayMeanValue>8.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="425" y="200"/>
+        </graphics>
+      </transition>
+      <transition id="mr1">
+        <name>
+          <text>Переміщення і вивільнення деталі 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>14.0</timeDelay>
+          <delayMeanValue>14.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="730" y="185"/>
+        </graphics>
+      </transition>
+      <transition id="back1">
+        <name>
+          <text>Холостий хід 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>6.0</timeDelay>
+          <delayMeanValue>6.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="570" y="33"/>
+        </graphics>
+      </transition>
+      <transition id="v1TM1">
+        <name>
+          <text>Обробка на верстаті 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <standardDeviation>10.0</standardDeviation>
+          <distribution>norm</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1039" y="176"/>
+        </graphics>
+      </transition>
+      <transition id="cap2">
+        <name>
+          <text>Захоплення 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>8.0</timeDelay>
+          <delayMeanValue>8.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1342" y="196"/>
+        </graphics>
+      </transition>
+      <transition id="mr2">
+        <name>
+          <text>Переміщення і вивільнення 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>15.0</timeDelay>
+          <delayMeanValue>15.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1654" y="216"/>
+        </graphics>
+      </transition>
+      <transition id="back2">
+        <name>
+          <text>Холостий хід 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>7.0</timeDelay>
+          <delayMeanValue>7.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="1486" y="62"/>
+        </graphics>
+      </transition>
+      <transition id="v1TM2">
+        <name>
+          <text>Обробка на верстаті 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>100.0</timeDelay>
+          <delayMeanValue>100.0</delayMeanValue>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1958" y="179"/>
+        </graphics>
+      </transition>
+      <transition id="cap3">
+        <name>
+          <text>Захоплення 3</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>8.0</timeDelay>
+          <delayMeanValue>8.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="2264" y="193"/>
+        </graphics>
+      </transition>
+      <transition id="mr3">
+        <name>
+          <text>Переміщення і вивільнення 3</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>13.0</timeDelay>
+          <delayMeanValue>13.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="2567" y="200"/>
+        </graphics>
+      </transition>
+      <transition id="back3">
+        <name>
+          <text>Холостий хід 3</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>5.0</timeDelay>
+          <delayMeanValue>5.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="2404" y="76"/>
+        </graphics>
+      </transition>
+      <transition id="Tg2">
+        <name>
+          <text>Надходження деталі</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>40.0</timeDelay>
+          <delayMeanValue>40.0</delayMeanValue>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="129" y="957"/>
+        </graphics>
+      </transition>
+      <transition id="callAA">
+        <name>
+          <text>Робот A→A</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>3</priority>
+        </toolspecific>
+        <graphics>
+          <position x="398" y="797"/>
+        </graphics>
+      </transition>
+      <transition id="callAB">
+        <name>
+          <text>Робот B-A</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>6.0</timeDelay>
+          <delayMeanValue>6.0</delayMeanValue>
+          <priority>2</priority>
+        </toolspecific>
+        <graphics>
+          <position x="409" y="1018"/>
+        </graphics>
+      </transition>
+      <transition id="callAC">
+        <name>
+          <text>Робот C-A</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>13.0</timeDelay>
+          <delayMeanValue>13.0</delayMeanValue>
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="415" y="1155"/>
+        </graphics>
+      </transition>
+      <transition id="capA">
+        <name>
+          <text>Захоплення (A)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>8.0</timeDelay>
+          <delayMeanValue>8.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="719" y="989"/>
+        </graphics>
+      </transition>
+      <transition id="mrA">
+        <name>
+          <text>Переміщення і вивільнення A-B</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>14.0</timeDelay>
+          <delayMeanValue>14.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1016" y="935"/>
+        </graphics>
+      </transition>
+      <transition id="v2TM1">
+        <name>
+          <text>Обробка на верстаті 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <standardDeviation>10.0</standardDeviation>
+          <distribution>norm</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1328" y="949"/>
+        </graphics>
+      </transition>
+      <transition id="callBA">
+        <name>
+          <text>Робот A-B</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>6.0</timeDelay>
+          <delayMeanValue>6.0</delayMeanValue>
+          <priority>2</priority>
+        </toolspecific>
+        <graphics>
+          <position x="1640" y="772"/>
+        </graphics>
+      </transition>
+      <transition id="callBB">
+        <name>
+          <text>Робот B-B</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>3</priority>
+        </toolspecific>
+        <graphics>
+          <position x="1663" y="1043"/>
+        </graphics>
+      </transition>
+      <transition id="callBC">
+        <name>
+          <text>Робот C-B</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>7.0</timeDelay>
+          <delayMeanValue>7.0</delayMeanValue>
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="1683" y="1209"/>
+        </graphics>
+      </transition>
+      <transition id="capB">
+        <name>
+          <text>Захоплення (B)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>8.0</timeDelay>
+          <delayMeanValue>8.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1955" y="983"/>
+        </graphics>
+      </transition>
+      <transition id="mrB">
+        <name>
+          <text>Переміщення і вивільнення B-C</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>15.0</timeDelay>
+          <delayMeanValue>15.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="2241" y="952"/>
+        </graphics>
+      </transition>
+      <transition id="v2TM2">
+        <name>
+          <text>Обробка на верстаті 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>100.0</timeDelay>
+          <delayMeanValue>100.0</delayMeanValue>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="2545" y="969"/>
+        </graphics>
+      </transition>
+      <transition id="callCA">
+        <name>
+          <text>Робот A-C</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>13.0</timeDelay>
+          <delayMeanValue>13.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="2865" y="800"/>
+        </graphics>
+      </transition>
+      <transition id="callCB">
+        <name>
+          <text>Робот B-C</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>7.0</timeDelay>
+          <delayMeanValue>7.0</delayMeanValue>
+          <priority>1</priority>
+        </toolspecific>
+        <graphics>
+          <position x="2874" y="1038"/>
+        </graphics>
+      </transition>
+      <transition id="callCC">
+        <name>
+          <text>Робот C-C</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <priority>3</priority>
+        </toolspecific>
+        <graphics>
+          <position x="2874" y="1209"/>
+        </graphics>
+      </transition>
+      <transition id="capC">
+        <name>
+          <text>Захоплення (C)</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>8.0</timeDelay>
+          <delayMeanValue>8.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="3154" y="960"/>
+        </graphics>
+      </transition>
+      <transition id="mrC">
+        <name>
+          <text>Переміщення і вивільнення C-D</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>13.0</timeDelay>
+          <delayMeanValue>13.0</delayMeanValue>
+          <standardDeviation>1.0</standardDeviation>
+          <distribution>unif</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="3469" y="909"/>
+        </graphics>
+      </transition>
+      <transition id="backDC">
+        <name>
+          <text>Холостий хід D-C</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>5.0</timeDelay>
+          <delayMeanValue>5.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="3174" y="1493"/>
+        </graphics>
+      </transition>
+      <arc id="a0" source="g1" target="Tg1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a3" source="arr1" target="cap1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a4" source="r1" target="cap1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a6" source="c1" target="mr1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a9" source="ret1" target="back1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a11" source="q1" target="v1TM1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a12" source="v1slot1" target="v1TM1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a15" source="d1" target="cap2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a16" source="r2" target="cap2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a18" source="c2" target="mr2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a21" source="ret2" target="back2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a23" source="q2" target="v1TM2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a24" source="v1slot2" target="v1TM2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a27" source="d2" target="cap3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a28" source="r3" target="cap3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a30" source="c3" target="mr3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a33" source="ret3" target="back3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a35" source="g2" target="Tg2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a38" source="arr2" target="callAA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a39" source="RA" target="callAA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a41" source="arr2" target="callAB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a42" source="RB" target="callAB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a44" source="arr2" target="callAC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a45" source="RC" target="callAC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a50" source="readyA" target="capA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a52" source="carryA" target="mrA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a55" source="q1b" target="v2TM1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a56" source="v2slot1" target="v2TM1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a59" source="d1b" target="callBA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a60" source="RA" target="callBA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a62" source="d1b" target="callBB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a63" source="RB" target="callBB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a65" source="d1b" target="callBC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a66" source="RC" target="callBC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a71" source="readyB" target="capB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a73" source="carryB" target="mrB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a76" source="q2b" target="v2TM2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a77" source="v2slot2" target="v2TM2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a80" source="d2b" target="callCA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a81" source="RA" target="callCA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a83" source="d2b" target="callCB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a84" source="RB" target="callCB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a86" source="d2b" target="callCC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a87" source="RC" target="callCC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a92" source="readyC" target="capC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a94" source="carryC" target="mrC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a98" source="retD" target="backDC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a1" source="Tg1" target="g1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a2" source="Tg1" target="arr1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a5" source="cap1" target="c1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a7" source="mr1" target="q1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a8" source="mr1" target="ret1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a10" source="back1" target="r1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a13" source="v1TM1" target="v1slot1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a14" source="v1TM1" target="d1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a17" source="cap2" target="c2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a19" source="mr2" target="q2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a20" source="mr2" target="ret2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a22" source="back2" target="r2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a25" source="v1TM2" target="v1slot2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a26" source="v1TM2" target="d2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a29" source="cap3" target="c3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a31" source="mr3" target="store1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a32" source="mr3" target="ret3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a34" source="back3" target="r3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a36" source="Tg2" target="g2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a37" source="Tg2" target="arr2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a40" source="callAA" target="readyA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a43" source="callAB" target="readyA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a46" source="callAC" target="readyA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a51" source="capA" target="carryA">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a53" source="mrA" target="q1b">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a54" source="mrA" target="RB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a57" source="v2TM1" target="v2slot1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a58" source="v2TM1" target="d1b">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a61" source="callBA" target="readyB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a64" source="callBB" target="readyB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a67" source="callBC" target="readyB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a72" source="capB" target="carryB">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a74" source="mrB" target="q2b">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a75" source="mrB" target="RC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a78" source="v2TM2" target="v2slot2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a79" source="v2TM2" target="d2b">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a82" source="callCA" target="readyC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a85" source="callCB" target="readyC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a88" source="callCC" target="readyC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a93" source="capC" target="carryC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a95" source="mrC" target="store2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a97" source="mrC" target="retD">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a99" source="backDC" target="RC">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+    </page>
+    <toolspecific tool="PetriObjModel" version="2.8.1">
+      <petriObjectLinks/>
+    </toolspecific>
+  </net>
+</pnml>

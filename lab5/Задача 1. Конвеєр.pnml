@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<pnml xmlns="http://www.pnml.org/version-2009/grammar/pnml">
+  <net id="n-1." type="http://www.pnml.org/version-2009/grammar/ptnet">
+    <name>
+      <text>Задача 1. Конвеєр</text>
+    </name>
+    <page id="object0">
+      <name>
+        <text>Free elements</text>
+      </name>
+      <toolspecific tool="PetriObjModel" version="2.8.1">
+        <petriObject contentVisible="true" index="0" modelId="free" name="Free elements" priority="0" x="0" y="0"/>
+      </toolspecific>
+      <place id="gen">
+        <name>
+          <text>Генератор</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="-50" y="300"/>
+        </graphics>
+      </place>
+      <place id="done">
+        <name>
+          <text>Опрацьовані деталі</text>
+        </name>
+        <graphics>
+          <position x="820" y="-60"/>
+        </graphics>
+      </place>
+      <place id="at1">
+        <name>
+          <text>Деталь біля пристрою 1</text>
+        </name>
+        <graphics>
+          <position x="238" y="316"/>
+        </graphics>
+      </place>
+      <place id="free1">
+        <name>
+          <text>Пристрій 1 вільний</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="112" y="168"/>
+        </graphics>
+      </place>
+      <place id="at2">
+        <name>
+          <text>Деталь біля пристрою 2</text>
+        </name>
+        <graphics>
+          <position x="529" y="299"/>
+        </graphics>
+      </place>
+      <place id="free2">
+        <name>
+          <text>Пристрій 2 вільний</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="421" y="177"/>
+        </graphics>
+      </place>
+      <place id="at3">
+        <name>
+          <text>Деталь біля пристрою 3</text>
+        </name>
+        <graphics>
+          <position x="829" y="313"/>
+        </graphics>
+      </place>
+      <place id="free3">
+        <name>
+          <text>Пристрій 3 вільний</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="934" y="165"/>
+        </graphics>
+      </place>
+      <place id="at4">
+        <name>
+          <text>Деталь біля пристрою 4</text>
+        </name>
+        <graphics>
+          <position x="1134" y="309"/>
+        </graphics>
+      </place>
+      <place id="free4">
+        <name>
+          <text>Пристрій 4 вільний</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="1251" y="183"/>
+        </graphics>
+      </place>
+      <place id="at5">
+        <name>
+          <text>Деталь біля пристрою 5</text>
+        </name>
+        <graphics>
+          <position x="1439" y="331"/>
+        </graphics>
+      </place>
+      <place id="free5">
+        <name>
+          <text>Пристрій 5 вільний</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+        <graphics>
+          <position x="1586" y="183"/>
+        </graphics>
+      </place>
+      <transition id="Tgen">
+        <name>
+          <text>Надходження деталі</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>15.0</timeDelay>
+          <delayMeanValue>15.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="90" y="300"/>
+        </graphics>
+      </transition>
+      <transition id="proc1">
+        <name>
+          <text>Обробка пристроєм 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <priority>1</priority>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="261" y="167"/>
+        </graphics>
+      </transition>
+      <transition id="pass1">
+        <name>
+          <text>Конвеєр 1-2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="369" y="298"/>
+        </graphics>
+      </transition>
+      <transition id="proc2">
+        <name>
+          <text>Обробка пристроєм 2</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <priority>1</priority>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="553" y="160"/>
+        </graphics>
+      </transition>
+      <transition id="pass2">
+        <name>
+          <text>Конвеєр 2→3</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="669" y="301"/>
+        </graphics>
+      </transition>
+      <transition id="proc3">
+        <name>
+          <text>Обробка пристроєм 3</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <priority>1</priority>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="798" y="162"/>
+        </graphics>
+      </transition>
+      <transition id="pass3">
+        <name>
+          <text>Конвеєр 3→4</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="970" y="300"/>
+        </graphics>
+      </transition>
+      <transition id="proc4">
+        <name>
+          <text>Обробка пристроєм 4</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <priority>1</priority>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1100" y="175"/>
+        </graphics>
+      </transition>
+      <transition id="pass4">
+        <name>
+          <text>Конвеєр 4→5</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="1270" y="300"/>
+        </graphics>
+      </transition>
+      <transition id="proc5">
+        <name>
+          <text>Обробка пристроєм 5</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>60.0</timeDelay>
+          <delayMeanValue>60.0</delayMeanValue>
+          <priority>1</priority>
+          <distribution>exp</distribution>
+        </toolspecific>
+        <graphics>
+          <position x="1435" y="175"/>
+        </graphics>
+      </transition>
+      <transition id="ret">
+        <name>
+          <text>Повернення до пристрою 1</text>
+        </name>
+        <toolspecific tool="PetriObjModel" version="2.8.1">
+          <timeDelay>300.0</timeDelay>
+          <delayMeanValue>300.0</delayMeanValue>
+        </toolspecific>
+        <graphics>
+          <position x="903" y="629"/>
+        </graphics>
+      </transition>
+      <arc id="a0" source="gen" target="Tgen">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a2" source="at1" target="proc1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a3" source="free1" target="proc1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a6" source="at1" target="pass1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a7" source="at2" target="proc2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a8" source="free2" target="proc2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a11" source="at2" target="pass2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a12" source="at3" target="proc3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a13" source="free3" target="proc3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a16" source="at3" target="pass3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a17" source="at4" target="proc4">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a18" source="free4" target="proc4">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a21" source="at4" target="pass4">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a22" source="at5" target="proc5">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a23" source="free5" target="proc5">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a31" source="at5" target="ret">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a1" source="Tgen" target="gen">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a4" source="proc1" target="free1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a5" source="proc1" target="done">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a9" source="proc2" target="free2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a10" source="proc2" target="done">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a14" source="proc3" target="free3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a15" source="proc3" target="done">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a19" source="proc4" target="free4">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a20" source="proc4" target="done">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a24" source="proc5" target="free5">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a25" source="proc5" target="done">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a26" source="pass1" target="at2">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a27" source="pass2" target="at3">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a28" source="pass3" target="at4">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a29" source="pass4" target="at5">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a30" source="Tgen" target="at1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+      <arc id="a32" source="ret" target="at1">
+        <inscription>
+          <text>1</text>
+        </inscription>
+      </arc>
+    </page>
+    <toolspecific tool="PetriObjModel" version="2.8.1">
+      <petriObjectLinks/>
+    </toolspecific>
+  </net>
+</pnml>
